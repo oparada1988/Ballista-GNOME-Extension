@@ -1,0 +1,15 @@
+{
+  "uuid": "ballista@oparada1988.github.io",
+  "name": "Ballista Smart Profiles",
+  "description": "Provides read-only focused window detection over D-Bus and an optional Quick Settings toggle for Ballista Smart Profiles.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.ballista",
+  "url": "https://github.com/oparada1988/Ballista"
+}

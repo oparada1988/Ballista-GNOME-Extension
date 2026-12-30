@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.ballista" path="/org/gnome/shell/extensions/ballista/">
+    <key name="show-quick-settings-toggle" type="b">
+      <default>true</default>
+      <summary>Show Ballista toggle in Quick Settings</summary>
+      <description>Display a Ballista Smart Profiles quick toggle pill in the GNOME Quick Settings panel.</description>
+    </key>
+  </schema>
+</schemalist>
